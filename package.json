@@ -1,0 +1,31 @@
+{
+  "name": "claude-code-music-download",
+  "version": "1.0.0",
+  "description": "Claude Code skill for downloading music from YouTube",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "keywords": [
+    "claude-code",
+    "skill",
+    "music",
+    "download",
+    "youtube",
+    "yt-dlp",
+    "audio"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ytsr": "^3.8.4",
+    "glob": "^10.3.10"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": ""
+  }
+}
